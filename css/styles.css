@@ -57,7 +57,6 @@ header {
 nav ul {
   list-style-type: none;
   padding: 0;
-  /* margin: 0; */
   display: flex;
   flex-flow: row wrap;
   align-items: center;
@@ -69,7 +68,6 @@ nav a {
   color: var(--white);
   text-decoration: none;
   font-size: 20px;
-  /* margin-left: 2.5rem; */
 }
 
 h1 {
@@ -78,7 +76,6 @@ h1 {
   line-height: var(--height);
   font-weight: var(--weight);
   text-transform: uppercase;
-  /* margin: 0 auto; */
   text-align: center;
 }
 
@@ -143,14 +140,12 @@ h4 {
 
 .photo {
   width: 100%;
-  /* height: 350px; */
 }
 .photo1 {
   width: 100%;
-  /* height: 350px; */
 }
 .photo2 {
-  width: 50%;
+  width: 100%;
 }
 
 p {
@@ -260,11 +255,35 @@ footer {
     width: 50%;
     padding: 2rem 0;
   }
+  .photo2 {
+    width: 50%;
+    padding: 2rem 0;
+  }
   .hero-card {
     padding: 1rem;
     height: 420px;
   }
   .hero-card2 {
+    height: 350px;
+    padding: 2rem;
+    margin-top: -3.1em;
+  }
+  .hero-card3{
+    height: 475px;
+    padding: 2rem ;
+    margin-top: -3.1em;
+  }
+  #form{
+margin-top: 2rem;
+  }
+  #form2{
+  
+    padding: 5rem 5rem 0 0;
+  }
+  #form3{
+    padding: 10rem 5rem 3rem 3rem;
+  }
+  .hero-card4{
     height: 350px;
     padding: 2rem;
     margin-top: -3.1em;
@@ -302,11 +321,8 @@ footer {
     width: 5.5rem;
   }
   h1 {
-    /* display: flex; */
     font-size: 51px;
-    /* align-items: center; */
     margin-right: 18rem;
-    /* justify-content: flex-start; */
     align-items: center;
   }
   h2 {
@@ -327,7 +343,6 @@ footer {
   }
   .p3 {
     font-size: 15px;
-    /* width: 800px; */
   }
   nav ul {
     gap: 1rem;
@@ -341,6 +356,10 @@ footer {
     width: 50%;
   }
   .photo1 {
+    width: 50%;
+    padding: 0;
+  }
+  .photo2{
     width: 50%;
     padding: 0;
   }
